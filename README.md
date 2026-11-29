@@ -159,6 +159,34 @@ Used on my own stock screener: **70 ideas tested, 36 failed, none passed every c
 
 </div>
 
+---
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/%E2%9C%A6%20TOOL%20%E2%80%94%2005-1d8a7c?style=for-the-badge&labelColor=0b3d2e"/>
+
+### KSA TP Library: what do Saudi transfer pricing rules require, and how do other countries compare?
+
+![Live](https://img.shields.io/badge/Live_in_your_browser-0f766e?style=flat-square)
+![Sources](https://img.shields.io/badge/Every_rule_sourced-0b3d2e?style=flat-square)
+![No tracking](https://img.shields.io/badge/No_cookies_or_tracking-c8a24a?style=flat-square)
+
+</div>
+
+| Problem | What it does |
+|---|---|
+| The binding Transfer Pricing Bylaws are in Arabic, and the English Guidelines are out of date | All **27 articles** of the Bylaws (as amended in 2023) in plain words, each with key points, a **habit** line, the Guidelines and OECD references, and a link to the official Arabic |
+| Tax and zakat payers are unsure what they must file and when | A **"do the rules apply to me?" checker**, the who-must-do-what table, a deadline calculator and the SAR 6m / 48m / 100m / 3.2bn thresholds |
+| Advisers compare KSA with other regimes from memory | **13 countries** plus the OECD and UN baselines on 16 topics, foreign **case law with a KSA lens**, the TP layer of Saudi treaties and a **range calculator** (KSA, US, India, Germany, OECD) |
+
+Sister references: [KSA Treaty Library](https://shamoilp.github.io/ksa-treaty-library/) · [KSA Tax & Zakat Library](https://shamoilp.github.io/ksa-tax-zakat-library/)
+
+<div align="center">
+
+[![Open the library](https://img.shields.io/badge/Open_the_library-KSA_TP_Library-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shamoilp.github.io/ksa-tp-library/)
+
+</div>
+
 ### Also built
 
 | Project | What it is |
